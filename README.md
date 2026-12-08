@@ -70,15 +70,12 @@ In 2013, experts predicted around 14,000 people with diabetes in the borough by 
 
 ## Files
 
-```
-data/       Overview.csv, Trends.csv, chart_data.csv
-sql/        01_london_ranking.sql, 02_trend.sql
-excel/      bd_trend_chart.xlsx
-powerbi/    bd_dashboard.pbix
-images/     charts and dashboard screenshot
-03_python_analysis.ipynb
-04_forecast.ipynb
-```
+Data:       Overview.csv, Trends.csv, chart_data.csv
+SQL:        01_london_ranking.sql, 02_trend.sql, bd-diabetes-project.sql
+Excel:      bd_trend_chart.xlsx
+Power BI:   bd_dashboard.pbix
+Python:     03_python_analysis.ipynb, 04_forecast.ipynb
+Charts:     the .png files
 
 ## About me
 
