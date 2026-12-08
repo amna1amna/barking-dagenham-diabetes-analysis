@@ -2,7 +2,7 @@
 
 I work in NHS community services in North East London, and I kept hearing that diabetes was rising fast in Barking & Dagenham. I wanted to see what the data actually said, so I built this project using public NHS data and four tools: SQL, Excel, Power BI and Python.
 
-![Barking & Dagenham vs England](images/bd_trend_chart.png)
+![Barking & Dagenham vs England](bd_trend_chart.png)
 
 ## What I wanted to find out
 
@@ -29,12 +29,12 @@ Between 2012/13 and 2025/26 the rate went from 6.8% to 10.9% (England went from 
 **3. Part of the high rate is good news.**
 Areas that are better at diagnosing diabetes also record more of it (correlation 0.78). Barking & Dagenham's GPs find around 86% of cases, so its figure is close to reality. Some wealthy central London boroughs look much healthier on paper, but an estimated 40 to 45% of their cases haven't been diagnosed.
 
-![Undiagnosed diabetes](images/undiagnosed_diabetes.png)
+![Undiagnosed diabetes](undiagnosed_diabetes.png)
 
 **4. A 2013 prediction was passed 12 years early.**
 In 2013, experts predicted around 14,000 people with diabetes in the borough by 2030. That number was passed in 2017/18. If the trend continues, it could reach about 26,000 by 2029/30.
 
-![Forecast](images/bd_forecast.png)
+![Forecast](bd_forecast.png)
 
 **5. The next wave is already visible.**
 15.6% of adults are recorded as pre-diabetic, the highest in London. Pre-diabetes was the indicator most closely linked to diabetes across all areas (correlation 0.80), so prevention matters here more than anywhere.
@@ -54,7 +54,7 @@ In 2013, experts predicted around 14,000 people with diabetes in the borough by 
 | 4 | **Python** (pandas, seaborn, plotly) | Explored and reshaped the data, looked at correlations and measured undiagnosed diabetes |
 | 5 | **Python** (numpy) | Fitted a linear trend and forecast patient numbers to 2029/30 |
 
-![Power BI dashboard](images/bd_dashboard.png)
+![Power BI dashboard](bd_dashboard.png)
 
 ## Things that went wrong (and what I learned)
 
